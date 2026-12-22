@@ -1,6 +1,6 @@
 id = "laravel-lsp"
 name = "Laravel LSP"
-version = "0.1.0"
+version = "0.2.0"
 schema_version = 1
 authors = ["fiidev"]
 description = "Laravel-aware PHP language server: models, facades, routes, requests, validation and endpoints."
@@ -8,4 +8,4 @@ repository = "https://github.com/fiidev/laravel-lsp"
 
 [language_servers.laravel-lsp]
 name = "Laravel LSP"
-languages = ["PHP"]
+languages = ["PHP", "Blade"]
