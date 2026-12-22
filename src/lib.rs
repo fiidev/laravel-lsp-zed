@@ -9,7 +9,7 @@ const SERVER_URL: &str =
 const SERVER_FILE: &str = "laravel-lsp.phar";
 /// Version of the bundled PHP server expected by this extension. Bump alongside
 /// `LaravelLsp\Server::VERSION` so stale downloads are refreshed.
-const SERVER_VERSION: &str = "0.7.1";
+const SERVER_VERSION: &str = "0.7.2";
 const SERVER_VERSION_FILE: &str = "laravel-lsp.version";
 const DOWNLOAD_TEMP_FILE: &str = "laravel-lsp.phar.download";
 const LANGUAGE_SERVER_ID: &str = "laravel-lsp";
